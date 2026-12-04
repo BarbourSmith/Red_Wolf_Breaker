@@ -2610,8 +2610,8 @@
             },
             {
               "name": "Item Name",
-              "ioValue": "RED WOLF waterproof circuit breaker, surface mount, manual reset",
-              "currentEquation": "RED WOLF waterproof circuit breaker, surface mount, manual reset"
+              "ioValue": "RED WOLF 60A waterproof circuit breaker, surface mount, manual reset",
+              "currentEquation": "RED WOLF 60A waterproof circuit breaker, surface mount, manual reset"
             },
             {
               "name": "Number Needed",
@@ -2628,7 +2628,7 @@
             }
           ],
           "BOMitem": {
-            "BOMitemName": "RED WOLF waterproof circuit breaker, surface mount, manual reset",
+            "BOMitemName": "RED WOLF 60A waterproof circuit breaker, surface mount, manual reset",
             "numberNeeded": 1,
             "costUSD": 15.99,
             "source": "https://www.amazon.com/dp/B08LYG7ZYF"

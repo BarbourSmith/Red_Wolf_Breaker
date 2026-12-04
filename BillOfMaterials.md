@@ -2,7 +2,7 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|RED WOLF waterproof circuit breaker, surface mount, manual reset|1|$15.99|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
+|RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|1|$15.99|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
 |Total: |1|$15.99| |
 
 _Amazon links in this list are affiliate links to fund development_
